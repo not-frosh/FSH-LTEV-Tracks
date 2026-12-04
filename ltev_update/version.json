@@ -1,0 +1,110 @@
+{
+  "version": "0.9.5",
+  "appver": "BETA 0.9.5 [PRIVATE]",
+  "baseUrl": "https://raw.githubusercontent.com/not-frosh/FSH-LTEV-Tracks/main/ltev_update/",
+  "generatedAt": "2026-12-04T04:38:26Z",
+  "files": [
+    {
+      "path": "src/modules/settings.lua",
+      "size": 103202,
+      "minBytes": 32,
+      "sha256": "b3e2c9416f7883e29a04abbc7e5537260d551c246d7a82d8050bc4121a099a9d"
+    },
+    {
+      "path": "src/modules/i18n.lua",
+      "size": 53170,
+      "minBytes": 32,
+      "sha256": "21cf79d9e1f37a744c88f8277ed83d4efe9bec8319c214b186a094e25e1c1418"
+    },
+    {
+      "path": "src/modules/int_msg.lua",
+      "size": 12742,
+      "minBytes": 32,
+      "sha256": "5fc388b103046b334e6724f3339543aeb02dc44a32ef482dae5dd8a81ac06f70"
+    },
+    {
+      "path": "src/modules/ltev_msg.lua",
+      "size": 32034,
+      "minBytes": 32,
+      "sha256": "a176e66ae496f816ce7b2c5444f1d805be904123dc18101b5ee72640f219715d"
+    },
+    {
+      "path": "src/modules/hud.lua",
+      "size": 34986,
+      "minBytes": 32,
+      "sha256": "b1564256fd66ef62bb7cabbecaeb12c1f211d41c26378310eb164e65621fba7c"
+    },
+    {
+      "path": "src/modules/widgets_ui.lua",
+      "size": 33178,
+      "minBytes": 32,
+      "sha256": "8bc220e354c54df18b076d0533c640e76a56af344b5fea3f7f8569cc3124eaf0"
+    },
+    {
+      "path": "src/modules/cut_detector.lua",
+      "size": 60470,
+      "minBytes": 32,
+      "sha256": "4030e3d1546f344e6513cbf1a0fc24cf8f505b41c957203681d8283920d99a34"
+    },
+    {
+      "path": "src/modules/smart_cuts.lua",
+      "size": 75758,
+      "minBytes": 32,
+      "sha256": "bfd1a4b274cb55be0f42cb9d3dd4be25bfa0791532927f33f106a2742a77fac6"
+    },
+    {
+      "path": "src/modules/penalties.lua",
+      "size": 107906,
+      "minBytes": 32,
+      "sha256": "a52036876f0e877edf65b0b3506e755a44bc5346657155aa9837667d9a75cac1"
+    },
+    {
+      "path": "src/modules/commands.lua",
+      "size": 61882,
+      "minBytes": 32,
+      "sha256": "4713c8fa61ec6b6336e7b9d28ce01ccc248e5f0a0dc26143ee525b73ec987dcd"
+    },
+    {
+      "path": "src/modules/radar.lua",
+      "size": 81230,
+      "minBytes": 32,
+      "sha256": "8888fcf14251572a6e53929249c4ce692981b7c45e62f86e9ae1352d333a96a5"
+    },
+    {
+      "path": "src/modules/screen.lua",
+      "size": 9734,
+      "minBytes": 32,
+      "sha256": "a334243299b641e86906be210d5bebf60a7ab90ad4cc305642e91152d38dde1d"
+    },
+    {
+      "path": "src/modules/fsh_client.lua",
+      "size": 26458,
+      "minBytes": 32,
+      "sha256": "5b50f4d3c220e67fd17494d51f844fdd3624598d308a5d4b25a065b6d77d24bd"
+    },
+    {
+      "path": "src/modules/server_bus.lua",
+      "size": 64578,
+      "minBytes": 32,
+      "sha256": "84e4e3a2b6d4fed5c3723e55066f1f1bd4287267810f64fffab04389c7da9f04"
+    },
+    {
+      "path": "src/modules/updater.lua",
+      "size": 40030,
+      "minBytes": 32,
+      "sha256": "4719b35b53a3c4c9a3d25c3b66ee7fe598de5c94aa95a39b7885e4d24edbc311"
+    },
+    {
+      "path": "manifest.ini",
+      "size": 573,
+      "minBytes": 32,
+      "sha256": "b09478cea24d9fddaf5f5f4dd4dafb05cf4d4220a5064257a2d207d302c1dfb4"
+    },
+    {
+      "path": "FSH_LTEV.lua",
+      "size": 32758,
+      "minBytes": 32,
+      "sha256": "9628b493f977cf0e54a4550ace6247bfe0bbbf4c9810b14f734ba70cd74ecbcb"
+    }
+  ]
+}
